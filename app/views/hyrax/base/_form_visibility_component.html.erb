@@ -54,26 +54,6 @@
             </div>
           </label>
         </li>
-        <li class="form-check">
-          <label class="form-check-label">
-            <%= f.radio_button :visibility, Hydra::AccessControls::AccessRight::VISIBILITY_TEXT_VALUE_LEASE, class: 'form-check-input', data: { 'target': '#collapseLease' } %>
-            <%= visibility_badge(Hydra::AccessControls::AccessRight::VISIBILITY_TEXT_VALUE_LEASE) %>
-            <br />
-            <%= t('hyrax.visibility.lease.note_html') %>
-            <div class="collapse" id="collapseLease">
-              <div class="form-sm">
-                <%= f.input :visibility_during_lease, wrapper: :inline, collection: visibility_options(:loosen), include_blank: false %>
-                <br />
-                <%= t('hyrax.works.form.visibility_until') %>
-                <br />
-                <%= f.date_field :lease_expiration_date, wrapper: :inline, value: f.object.lease_expiration_date || Date.tomorrow, class: 'datepicker form-control' %>
-                <br />
-                <%= f.input :visibility_after_lease, wrapper: :inline, collection: visibility_options(:restrict), include_blank: false %>
-                <br />
-              </div>
-            </div>
-          </label>
-        </li>
 
         <% if option_visible_to_depositor?(f.object.model, current_user) %>
         <li class="form-check">
