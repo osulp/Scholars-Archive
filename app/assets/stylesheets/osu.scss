@@ -767,3 +767,12 @@ button.btn-secondary {
 form label {
   font-weight: bold;
 }
+
+// Increase dropzone size for file upload
+.dropzone {
+  border: 2px dashed $osu-black !important;
+  background: $gray-lighter !important;
+  vertical-align: middle !important;
+  line-height: 10rem !important;
+  height: 10rem !important;
+}
