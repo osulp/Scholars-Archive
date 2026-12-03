@@ -8,7 +8,7 @@ end
 # Bundle edge Rails instead: gem 'rails', github: 'rails/rails'
 gem 'rails', '~> 6.0.6'
 # Use Puma as the app server
-gem 'puma', '~> 5.6.7'
+gem 'puma', '~> 7.2.1'
 
 gem 'concurrent-ruby', '1.3.4'
 
