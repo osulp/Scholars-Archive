@@ -354,7 +354,8 @@ GEM
     erubi (1.13.1)
     ethon (0.16.0)
       ffi (>= 1.15.0)
-    excon (0.71.1)
+    excon (1.5.0)
+      logger
     execjs (2.10.0)
     faraday (1.10.6)
       faraday-em_http (~> 1.0)
