@@ -274,6 +274,13 @@ Hyrax.config do |config|
   rescue Errno::ENOENT
     config.browse_everything = nil
   end
+
+  # Options to control the file uploader
+  config.uploader = {
+    limitConcurrentUploads: 6,
+    maxNumberOfFiles: 100,
+    maxFileSize: ENV.fetch('MAXFILESIZE', '4096').to_i.megabytes
+  }
 end
 
 # Remove :after_fixity_check_failure messages
