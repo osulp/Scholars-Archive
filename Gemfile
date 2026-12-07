@@ -10,7 +10,7 @@ gem 'rails', '~> 6.0.6'
 # Use Puma as the app server
 gem 'puma', '~> 5.6.7'
 
-gem 'concurrent-ruby', '1.3.4'
+gem 'concurrent-ruby', '1.3.7'
 
 # Use SCSS for stylesheets
 gem 'sassc-rails', '~> 2.1'
