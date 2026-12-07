@@ -108,8 +108,8 @@ GEM
       minitest (~> 5.1)
       tzinfo (~> 1.1)
       zeitwerk (~> 2.2, >= 2.2.2)
-    addressable (2.8.0)
-      public_suffix (>= 2.0.2, < 5.0)
+    addressable (2.10.0)
+      public_suffix (>= 2.0.2, < 8.0)
     almond-rails (0.3.0)
       rails (>= 4.2)
     anonymous_loader (0.1.5)
@@ -767,7 +767,7 @@ GEM
     pry-rails (0.3.9)
       pry (>= 0.10.4)
     psych (3.3.4)
-    public_suffix (4.0.7)
+    public_suffix (7.1.0)
     puma (5.6.8)
       nio4r (~> 2.0)
     qa (5.14.0)
@@ -1184,7 +1184,7 @@ PLATFORMS
   x86_64-linux
 
 DEPENDENCIES
-  addressable (= 2.8.0)
+  addressable (= 2.10.0)
   bagit (~> 0.6)
   blacklight-oembed
   blacklight_advanced_search
