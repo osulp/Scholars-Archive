@@ -240,7 +240,7 @@ namespace :scholars_archive do
     zip_file = File.new("./tmp/filesets_inventory.zip", "w+")
 
     # ZIP: Add file and zip them together
-    Zip::File.open(zip_file.path, Zip::File::CREATE) do |zip|
+    Zip::File.open(zip_file.path, create: true) do |zip|
       zip.add('filesets_inventory.csv', './tmp/filesets_inventory.csv')
       zip.add('filesets_failed.csv', './tmp/filesets_failed.csv')
     end
