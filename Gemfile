@@ -92,7 +92,7 @@ gem 'bagit', '~>0.6'
 gem 'riiif', '~> 2.5'
 
 # Security update
-gem 'rubyzip', '~> 1.3.0'
+gem 'rubyzip', '~> 3.4.0'
 
 # Unzip gems
 gem 'tar', '~> 0.1.0'
