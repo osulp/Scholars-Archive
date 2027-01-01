@@ -717,7 +717,7 @@ GEM
     net-smtp (0.5.2)
       net-protocol
     netrc (0.11.0)
-    nio4r (2.7.5)
+    nio4r (2.8.1)
     noid (0.9.0)
     noid-rails (3.2.0)
       actionpack (>= 5.0.0, < 8)
@@ -772,7 +772,7 @@ GEM
       pry (>= 0.10.4)
     psych (3.3.4)
     public_suffix (7.1.0)
-    puma (7.2.1)
+    puma (7.2.3)
       nio4r (~> 2.0)
     qa (5.14.0)
       activerecord-import
@@ -1228,7 +1228,7 @@ DEPENDENCIES
   okcomputer (~> 1.18)
   poltergeist
   pry-rails
-  puma (~> 7.2.1)
+  puma (~> 7.2.3)
   rails (~> 6.0.6)
   rails-controller-testing
   rdf (= 3.3.2)
